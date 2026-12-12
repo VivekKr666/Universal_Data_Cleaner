@@ -9,7 +9,7 @@ from cleaner.reports import save_reports
 def main():
 
     parser = argparse.ArgumentParser(
-        description="Universal Automated Data Cleaner"
+        description="Automated Data Cleaner"
     )
 
     parser.add_argument(
