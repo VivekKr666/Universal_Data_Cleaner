@@ -8,11 +8,11 @@ from cleaner.loader import load_uploaded_file
 
 
 st.set_page_config(
-    page_title="Universal Data Cleaner",
+    page_title="Data Cleaner",
     layout="wide"
 )
 
-st.title("Universal Data Cleaner")
+st.title("Data Cleaner")
 st.write(
     "Upload a data file to standardize text, identify missing values, "
     "remove duplicate rows, detect data types, and report outliers."
